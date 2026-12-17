@@ -187,9 +187,22 @@
       "kind": "group"
     },
     {
+      "id": "grp-2026-camp-lead",
+      "period": "2026",
+      "title": "수학몰입캠프 운영팀장",
+      "org": "대구광역시교육청 융합인재과",
+      "kind": "group"
+    },
+    {
       "id": "grp-2026-consult",
       "period": "2026",
       "title": "대구 인공지능 수학 교육지원단 컨설턴트",
+      "kind": "group"
+    },
+    {
+      "id": "grp-2026-mathai-consult",
+      "period": "2026",
+      "title": "수학과 인공지능 활용 컨설턴트",
       "kind": "group"
     },
     {

@@ -183,9 +183,22 @@
       "kind": "group"
     },
     {
+      "id": "grp-2026-camp-lead",
+      "period": "2026",
+      "title": "Team Lead, Mathematics Immersion Camp",
+      "org": "Convergence Talent Division, Daegu Metropolitan Office of Education",
+      "kind": "group"
+    },
+    {
       "id": "grp-2026-consult",
       "period": "2026",
       "title": "Consultant, Daegu AI Mathematics Education Support Group",
+      "kind": "group"
+    },
+    {
+      "id": "grp-2026-mathai-consult",
+      "period": "2026",
+      "title": "Consultant, AI in Mathematics Education",
       "kind": "group"
     },
     {
